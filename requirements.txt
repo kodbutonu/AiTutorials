@@ -1,0 +1,31 @@
+# AI Tutorials - Gerekli Python Kütüphaneleri
+# =============================================
+
+# Computer Vision ve Görüntü İşleme
+opencv-python==4.8.1.78
+numpy==1.24.3
+
+# Yüz Analizi ve Deep Learning
+deepface==0.0.79
+tf-keras==2.13.0
+tensorflow==2.13.0
+
+# Ses İşleme
+gtts==2.3.2
+
+# NLP ve Transformer Modelleri (opsiyonel)
+transformers==4.33.2
+torch==2.0.1
+torchvision==0.15.2
+
+# Web Geliştirme (opsiyonel)
+flask==2.3.3
+requests==2.31.0
+
+# Veri İşleme
+pandas==2.0.3
+matplotlib==3.7.2
+
+# Diğer Yardımcı Kütüphaneler
+pillow==10.0.0
+scipy==1.11.2
